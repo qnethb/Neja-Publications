@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "html-demo": {
+      "commit": "f66477f9e173bfb3b14af52dcbdb685298b86afb",
+      "computedHash": "6828f2c15d775081353a02e98fe68ba028df133a215aed3de9cb068b1bef14bd",
+      "skillPath": "agent-skills/web-design/html-demo/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
